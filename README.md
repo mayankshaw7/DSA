@@ -35,6 +35,7 @@ A curated repository dedicated to mastering core computer science concepts, algo
 | [0860-lemonade-change](https://github.com/mayankshaw7/DSA/tree/main/0860-lemonade-change/) | Easy |
 | [0877-stone-game](https://github.com/mayankshaw7/DSA/tree/main/0877-stone-game/) | Medium |
 | [1207-unique-number-of-occurrences](https://github.com/mayankshaw7/DSA/tree/main/1207-unique-number-of-occurrences/) | Easy |
+| [1352-product-of-the-last-k-numbers](https://github.com/mayankshaw7/DSA/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/mayankshaw7/DSA/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/mayankshaw7/DSA/tree/main/1547-minimum-cost-to-cut-a-stick/) | Hard |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/mayankshaw7/DSA/tree/main/1985-find-the-kth-largest-integer-in-the-array/) | Medium |
@@ -202,6 +203,7 @@ A curated repository dedicated to mastering core computer science concepts, algo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0901-online-stock-span](https://github.com/mayankshaw7/DSA/tree/main/0901-online-stock-span/) | Medium |
+| [1352-product-of-the-last-k-numbers](https://github.com/mayankshaw7/DSA/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -210,6 +212,7 @@ A curated repository dedicated to mastering core computer science concepts, algo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0901-online-stock-span](https://github.com/mayankshaw7/DSA/tree/main/0901-online-stock-span/) | Medium |
+| [1352-product-of-the-last-k-numbers](https://github.com/mayankshaw7/DSA/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -223,6 +226,7 @@ A curated repository dedicated to mastering core computer science concepts, algo
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/mayankshaw7/DSA/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0486-predict-the-winner](https://github.com/mayankshaw7/DSA/tree/main/0486-predict-the-winner/) | Medium |
 | [0877-stone-game](https://github.com/mayankshaw7/DSA/tree/main/0877-stone-game/) | Medium |
+| [1352-product-of-the-last-k-numbers](https://github.com/mayankshaw7/DSA/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [2729-check-if-the-number-is-fascinating](https://github.com/mayankshaw7/DSA/tree/main/2729-check-if-the-number-is-fascinating/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/mayankshaw7/DSA/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/mayankshaw7/DSA/tree/main/3622-check-divisibility-by-digit-sum-and-product/) | Easy |
@@ -409,6 +413,7 @@ A curated repository dedicated to mastering core computer science concepts, algo
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/mayankshaw7/DSA/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/mayankshaw7/DSA/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
